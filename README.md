@@ -37,7 +37,7 @@ I'd spent years before this working internationally (hospitality, reception, cus
 
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/anahi-amerise) · [Verdandi Labs]([(https://verdandi-labs.verdandi-labs.workers.dev/)] · Madrid 🇪🇸
+[LinkedIn](https://www.linkedin.com/in/anahi-amerise) · [Verdandi Labs][(https://verdandi-labs.verdandi-labs.workers.dev/)] · Madrid 🇪🇸
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0D5423&height=80&section=footer" width="100%"/>
 
